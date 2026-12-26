@@ -1,8 +1,21 @@
+![Image Recognition — CLASSIFICATION API](docs/portfolio/cover.svg)
+
 # Image Recognition API
 
-**Python · Deep Learning · Docker**
+`Python` &nbsp; `Deep Learning` &nbsp; `Docker`
 
 An experimental image classification API with a model directory, sample images and container build configuration.
+
+[Explore the source](#explore-the-source) · [Local development](#local-development) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| AI experiment | What to explore |
+| :--- | :--- |
+| **Model integration** | Sample images |
+| **Container configuration** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -23,4 +36,6 @@ python app.py
 
 Inspect the model and endpoint implementation before invoking it. Class predictions are experimental, not verified identity recognition.
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
